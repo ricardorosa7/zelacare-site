@@ -38,7 +38,7 @@
   <header>
     <div class="wrap">
       <h1>ZelaCare — Política de Privacidade e Termos de Uso</h1>
-      <p>Versão v3 · Atualizado em julho de 2026</p>
+      <p>Versão v4 · Atualizado em setembro de 2026</p>
     </div>
   </header>
   <main>
@@ -75,6 +75,7 @@
     <ul>
       <li>Dados de cadastro: nome completo, e-mail e senha criptografada.</li>
       <li>Dados de saúde: medicamentos, horários de dose, consultas agendadas e registros do diário de sintomas.</li>
+      <li>Dados de saúde do dispositivo (opcional): se você autorizar, sincronizamos do Health Connect (Android) ou HealthKit (iOS) dados de passos, frequência cardíaca, sono e distância percorrida, para exibição no seu histórico de bem-estar diário. Essa sincronização só ocorre com sua autorização explícita nas permissões do sistema operacional e pode ser desativada a qualquer momento nas configurações do seu aparelho.</li>
       <li>Imagens de caixas e receitas: fotos enviadas por você para leitura automática (OCR), processadas conforme a seção 7.</li>
       <li>Dados de contato: números de telefone de contatos de emergência cadastrados.</li>
       <li>Dados de assinatura: status do plano (gratuito/Premium) e período de vigência. Os pagamentos são processados pela Apple App Store ou Google Play; não temos acesso aos dados do seu cartão.</li>
@@ -87,6 +88,7 @@
     <ul>
       <li>Exibir seus medicamentos, doses e agenda de saúde no aplicativo.</li>
       <li>Enviar lembretes de dose e alertas de estoque baixo via notificação.</li>
+      <li>Exibir seu histórico de bem-estar diário (passos, frequência cardíaca, sono, distância) e gerar insights de saúde no plano Premium, quando você autoriza a sincronização com o Health Connect/HealthKit.</li>
       <li>Notificar contatos de emergência quando o botão de pânico é acionado.</li>
       <li>Enviar pedidos de reposição de medicamentos à farmácia via WhatsApp, quando solicitado.</li>
       <li>Melhorar o funcionamento do aplicativo com base em dados agregados e anônimos.</li>
@@ -118,15 +120,15 @@
     <ul>
       <li>Com o cuidador vinculado por você, conforme a seção 5, e na medida do consentimento concedido.</li>
       <li>Com provedores de infraestrutura (Supabase, Firebase) para armazenamento seguro e envio de notificações, sob acordo de confidencialidade.</li>
-      <li>Com a OpenAI, exclusivamente para leitura automática de imagens de caixas e receitas (OCR), conforme a seção 7.</li>
+      <li>Com a Anthropic (Claude), para leitura automática de imagens de caixas e receitas (OCR) e, no plano Premium, para gerar insights de bem-estar a partir do diário de sintomas e das condições de saúde cadastradas, conforme a seção 7.</li>
       <li>Com o serviço Z-API para envio de mensagens WhatsApp, limitado ao número de telefone e texto da mensagem.</li>
       <li>Com autoridades competentes, quando exigido por lei ou decisão judicial.</li>
     </ul>
 
-    <h2>7. Processamento de Imagens por Inteligência Artificial</h2>
+    <h2>7. Processamento por Inteligência Artificial</h2>
     <p>
       Ao usar a leitura automática de caixas de medicamento ou de receitas (OCR), a imagem
-      capturada é enviada à OpenAI, que extrai o texto e os dados do medicamento.
+      capturada é enviada à Anthropic (Claude), que extrai o texto e os dados do medicamento.
       Essa funcionalidade é opcional e só é acionada quando você escolhe fotografar um item.
     </p>
     <ul>
@@ -134,6 +136,13 @@
       <li>Não autorizamos o uso dessas imagens para treinamento de modelos de inteligência artificial.</li>
       <li>Se preferir não usar IA, você pode cadastrar todos os dados manualmente.</li>
     </ul>
+    <p>
+      No plano Premium, também usamos IA (Anthropic/Claude) para gerar um insight diário de
+      bem-estar, com base nas condições de saúde que você cadastrou e nos registros do seu
+      diário de sintomas do dia. Essa funcionalidade pode ser desativada a qualquer momento
+      pelo suporte, e os dados de passos/frequência cardíaca/sono/distância do Health Connect
+      não são enviados a essa IA — são usados apenas para exibição do seu histórico no app.
+    </p>
 
     <h2>8. Transferência Internacional de Dados</h2>
     <p>
